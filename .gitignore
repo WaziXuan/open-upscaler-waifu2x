@@ -1,0 +1,20 @@
+node_modules
+dist
+release
+*.log
+
+# temp dirs
+.npm-cache
+.tmp
+tmp-progress-check
+open-upscaler
+
+# engine binaries & models (download separately)
+resources/bin/*/waifu2x-ncnn-vulkan*
+resources/bin/*/*.dll
+resources/bin/*/models
+resources/bin/*/1260212165457-models
+
+# internal docs
+CLAUDE_HANDOFF_*.md
+JOURNAL.md
