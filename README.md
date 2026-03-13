@@ -72,9 +72,13 @@ npm run dist
 
 ### Engine Binary Setup / 引擎二进制部署
 
-Engine binaries are not included in the repo. Download [waifu2x-ncnn-vulkan](https://github.com/nihui/waifu2x-ncnn-vulkan/releases) and place files as follows:
+> **Note / 注意**: The installer already includes all engine binaries and models — install and use directly. This section is only for developers building from source.
+>
+> 安装包已内置引擎和模型，安装即可使用。本节仅面向从源码构建的开发者。
 
-引擎二进制未包含在仓库中，需手动下载 [waifu2x-ncnn-vulkan](https://github.com/nihui/waifu2x-ncnn-vulkan/releases) 并放置：
+Engine binaries are not included in the git repo. Download [waifu2x-ncnn-vulkan](https://github.com/nihui/waifu2x-ncnn-vulkan/releases) and place files as follows:
+
+引擎二进制未包含在 git 仓库中，需手动下载 [waifu2x-ncnn-vulkan](https://github.com/nihui/waifu2x-ncnn-vulkan/releases) 并放置：
 
 - `resources/bin/win32-x64/waifu2x-ncnn-vulkan.exe`
 - `resources/bin/win32-x64/vcomp140.dll`
